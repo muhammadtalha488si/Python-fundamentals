@@ -228,3 +228,121 @@
 #  print(student["name2"])
 # # no error->thy give out (none)
 # print(student.get("name2"))
+
+
+# 5:>>>                                insert the specifid item into the dictionary
+
+# student={
+#     "name":"muhammad talha",
+#     "subject":{
+#         "physics":75,
+#         "chem":95,
+#         "bio":83,
+#     }
+# }
+
+# student.update({"class":12})
+# print(student)
+
+#                                                       concept of sets
+
+# collection={1,2,3,4,3,"talha","khan",1.2,}
+# print(collection)
+
+#                                                         Methods in sets
+
+# 1:>                                                     Add and remove eliments
+
+# collection=set()
+# collection.add(1)
+# collection.add(2)
+# collection.add(1)
+# collection.add("talha")
+# collection.add(1.2)
+# collection.add((1,2,3,4,4,5))
+
+# collection.remove("talha")
+# print(collection)
+
+
+# 2:>>>                                       clear the set
+
+
+# collection=set()
+# collection.add(1)
+# collection.add(2)
+# collection.add(1)
+# collection.add("talha")
+# collection.add(1.2)
+# collection.add((1,2,3,4,4,5))
+
+# collection.clear()
+# print(len(collection))
+
+# 3:>>>                                         pop method
+
+# collection={1,2,3,4,3,"talha","khan",1.2,}
+
+# print(collection.pop())
+# print(collection.pop())
+
+# 4>>>                                          Union method
+
+# set1={1,2,3,4}
+# set2={3,4,5,6}
+
+# print(set1.union(set2))
+
+# 5>>                                        intersection method
+
+# set1={1,2,3,4}
+# set2={3,4,5,6}
+
+# print(set1.intersection(set2))                
+
+
+#                                        loops concept
+
+#                                         while loop
+
+#                                    print numbers 1 to 100
+
+# i=1
+# while i<=100:
+#     print(i)
+#     i+=1
+
+#                                        print numbers 100 to 1
+ 
+# i=100
+# while i>=1:
+#     print(i)
+#     i-=1      
+
+#                                        print the multiplication table of n number
+              
+# n=1
+# while n<=10:
+#     print(3*n)
+#     n+=1
+
+#                                          print eliment of the following list using looo
+
+# num=[1,12,23,34,45,56,67,78,89,90]
+# indx=0
+# while indx < len(num):
+#     print(num[indx])
+#     indx+=1 
+
+#            search for a number x in this tuple using loop
+
+# num=(1,12,23,34,45,56,67,78,89,90,67)
+
+# x=67
+
+# indx=0
+
+# while indx < len(num):
+#     if (num[indx]==x):
+#         print("found x=",indx)
+#     indx += 1
