@@ -2,8 +2,6 @@
 
 This repository contains my beginner-level Python practice. I used small examples and programming questions to revise fundamental Python concepts, built-in data structures, loops, and introductory Object-Oriented Programming (OOP).
 
-The exercises are kept together in `python.py`. Most examples are currently commented out, so they are available for reading and revision but will not run until uncommented. The countdown generator at the end of the file is executable.
-
 ## Topics Practiced
 
 ### 1. Python Fundamentals
